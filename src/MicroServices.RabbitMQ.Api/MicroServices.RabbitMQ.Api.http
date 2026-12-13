@@ -1,0 +1,6 @@
+@MicroServices.RabbitMQ.Api_HostAddress = http://localhost:5254
+
+GET {{MicroServices.RabbitMQ.Api_HostAddress}}/health
+Accept: application/json
+
+###
